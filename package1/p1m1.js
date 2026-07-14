@@ -1,0 +1,1 @@
+console.log("Started the React course by Maximilian Schwarzmuller.")
